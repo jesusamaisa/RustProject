@@ -1,6 +1,6 @@
 # RustProject
 
-Rust ile veri işleme ve yapay zekâ uygulamaları için geliştirdiğim araçları burada gün gün paylaşıyorum. Her proje bağımsız bir Cargo paketi. Proje adına tıklayarak kurulum adımlarına, kullanım örneklerine ve bilinen sınırlara ulaşabilirsiniz.
+Rust ile veri işleme ve yapay zekâ uygulamaları için geliştirdiğim araçları burada gün gün paylaşıyorum. Her projeyi kendi klasöründe bağımsız olarak çalıştırabilirsiniz. Proje adına tıklayarak kurulum adımlarına, kullanım örneklerine ve bilinen sınırlara ulaşabilirsiniz.
 
 ## Proje günlüğü
 
@@ -8,6 +8,7 @@ Rust ile veri işleme ve yapay zekâ uygulamaları için geliştirdiğim araçla
 | --- | --- | --- | --- |
 | 01 | 24.12.2026 | [drift-stream](drift-stream/) | CSV akışındaki dağılım değişimlerini kolon bazında saptar ve bozuk satırları ayırır. |
 | 02 | 24.12.2026 | [hybrid-idx](hybrid-idx/) | BM25 sözcük eşleşmelerini ve HNSW vektör aramasını RRF ile tek sonuç listesinde birleştirir. |
+| 03 | 25.12.2026 | [llm-edge-rs](llm-edge-rs/) | Tek makinede LLM yanıtlarını akış halinde sunar, istek kuyruğunu sınırlar ve Prometheus metrikleri yayınlar. |
 
 ## Hızlı başlangıç
 
@@ -39,6 +40,23 @@ Yerleşik vektörler yazım benzerliğini ölçer. Anlamsal arama için kendi be
 
 [Tasarım](hybrid-idx/docs/BOLUM.md) · [Performans ölçümleri](hybrid-idx/results/bench.md)
 
+### 03 · llm-edge-rs
+
+Depo kökünden sunucuyu başlatın. Varsayılan deneme motoru aynı girdiye aynı yanıtı verir. Model dosyası veya API anahtarı gerekmez.
+
+```sh
+cd llm-edge-rs
+cargo run --locked --release -p llm-edge -- serve
+```
+
+İkinci bir terminalden istek göndererek yanıtın parçalar halinde gelişini izleyin.
+
+```sh
+curl -N http://127.0.0.1:8080/v1/completions -H "Content-Type: application/json" -d '{"prompt":"Merhaba","max_tokens":16,"stream":true}'
+```
+
+[GGUF ile çalıştırma](llm-edge-rs/README.md) · [Sunucu tasarımı](llm-edge-rs/docs/BOLUM.md) · [Mistral 7B ölçümleri](llm-edge-rs/results/mistral-7b-q4.md)
+
 ## Testler
 
-Her projenin testlerini kendi klasöründe `cargo test --locked` ile çalıştırabilirsiniz.
+Her projenin testlerini kendi klasöründe `cargo test --workspace --locked` ile çalıştırabilirsiniz.

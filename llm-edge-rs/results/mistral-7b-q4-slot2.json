@@ -1,0 +1,16 @@
+[
+  {
+    "concurrency": 2,
+    "ok": 8,
+    "http_429": 0,
+    "http_503": 0,
+    "failed": 0,
+    "ttft_p50_ms": 5650.9823,
+    "ttft_p95_ms": 46903.9516,
+    "ttft_p99_ms": 46903.9516,
+    "tokens_per_s_request_p50": 1.3606814046368567,
+    "tokens_per_s_total": 1.4119714018841605,
+    "rss_peak_mib": 4465.41796875,
+    "nondeterministic": 0
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "concurrency": 1,
+    "ok": 64,
+    "http_429": 0,
+    "http_503": 0,
+    "failed": 0,
+    "ttft_p50_ms": 2.7365,
+    "ttft_p95_ms": 9.786100000000001,
+    "ttft_p99_ms": 21.7716,
+    "tokens_per_s_request_p50": 3741.2925868959746,
+    "tokens_per_s_total": 2784.2339926064965,
+    "rss_peak_mib": 11.3828125,
+    "nondeterministic": 0
+  },
+  {
+    "concurrency": 4,
+    "ok": 64,
+    "http_429": 0,
+    "http_503": 0,
+    "failed": 0,
+    "ttft_p50_ms": 2.2659,
+    "ttft_p95_ms": 12.0313,
+    "ttft_p99_ms": 13.521500000000001,
+    "tokens_per_s_request_p50": 2365.27189539585,
+    "tokens_per_s_total": 8101.939413832418,
+    "rss_peak_mib": 15.55859375,
+    "nondeterministic": 0
+  },
+  {
+    "concurrency": 8,
+    "ok": 64,
+    "http_429": 0,
+    "http_503": 0,
+    "failed": 0,
+    "ttft_p50_ms": 48.1594,
+    "ttft_p95_ms": 108.81920000000001,
+    "ttft_p99_ms": 129.5677,
+    "tokens_per_s_request_p50": 1155.4473928412813,
+    "tokens_per_s_total": 3627.9097957893737,
+    "rss_peak_mib": 17.7734375,
+    "nondeterministic": 0
+  }
+]
