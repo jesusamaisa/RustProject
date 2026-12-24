@@ -1,0 +1,26 @@
+name: drift-stream
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: drift-stream
+jobs:
+  check:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.100.0
+        with: { components: "rustfmt, clippy" }
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: drift-stream
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets --locked -- -D warnings
+      - run: cargo test --locked
+      - run: cargo run --locked -- demo
