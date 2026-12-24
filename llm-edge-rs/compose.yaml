@@ -1,0 +1,24 @@
+# docker compose up                       -> mock motoru, model dosyası gerekmez
+# docker compose --profile bench up       -> aynısı + yük üreteci
+# EDGE_ENGINE=gguf EDGE_MODEL=/models/x.gguf docker compose up  -> ./models/x.gguf
+services:
+  gateway:
+    build: .
+    image: llm-edge
+    ports: ["127.0.0.1:8080:8080"]
+    environment:
+      EDGE_ENGINE: ${EDGE_ENGINE:-mock}
+      EDGE_MODEL: ${EDGE_MODEL:-/data/tiny.gguf}
+      EDGE_SLOTS: ${EDGE_SLOTS:-2}
+      EDGE_QUEUE: ${EDGE_QUEUE:-16}
+    volumes: ["./models:/models:ro"]
+    stop_grace_period: 35s
+
+  bench:
+    profiles: [bench]
+    image: llm-edge
+    entrypoint: ["edge-loadgen", "--url", "http://gateway:8080", "--prompts", "/data/prompts.jsonl"]
+    command: ["--concurrency", "1,2,4", "--requests", "32"]
+    healthcheck: { disable: true }
+    depends_on:
+      gateway: { condition: service_healthy }
