@@ -1,0 +1,26 @@
+[package]
+name = "drift-stream"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+description = "CSV akışında PSI, KS ve entropi ile veri kayması algılama"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+statrs = { version = "0.19", default-features = false }
+
+[dev-dependencies]
+tempfile = "3"
+
+# Alarm oranı testleri binlerce pencere üretir.
+[profile.test]
+opt-level = 2
+
+[lints.rust]
+unsafe_code = "forbid"
