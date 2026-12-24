@@ -1,0 +1,62 @@
+{"id":"kutuphane-odunc","text":"Üniversite kütüphanesinden ödünç alınan kitaplar on beş gün içinde iade edilmelidir. Geciken her gün için ceza uygulanır."}
+{"id":"kutuphane-saat","text":"Merkez kütüphane hafta içi sabah sekizden gece on bire kadar açıktır; sınav döneminde yirmi dört saat hizmet verir."}
+{"id":"kitap-fuari","text":"Şehrin kitap fuarında yüzden fazla yayınevi stant açtı, yazarlar okurlarıyla imza gününde buluştu."}
+{"id":"yurt-basvuru","text":"Öğrenci yurduna başvurular ağustos ayında alınır. Gelir belgesi ve öğrenci belgesi sisteme yüklenmelidir."}
+{"id":"burs","text":"Başarı bursu, not ortalaması 3,50 üzerinde olan öğrencilere her ay karşılıksız ödenir."}
+{"id":"sinav-itiraz","text":"Sınav notuna itiraz, sonuçların ilanından itibaren beş iş günü içinde bölüm sekreterliğine dilekçeyle yapılır."}
+{"id":"staj","text":"Yaz stajı en az yirmi iş günüdür. Staj defteri işyeri tarafından kaşelenip komisyona teslim edilir."}
+{"id":"erasmus","text":"Erasmus hareketliliği için yabancı dil puanı en az 60 olmalı ve hibeler iki taksitte yatırılır."}
+{"id":"hata-e404","text":"E-404 hatası, istenen kaynağın sunucuda bulunamadığını gösterir. Adresi ve yönlendirme kurallarını denetleyin."}
+{"id":"hata-e503","text":"E-503 hatası sunucunun geçici olarak hizmet veremediğini bildirir; Retry-After başlığına uyup yeniden deneyin."}
+{"id":"hata-e429","text":"E-429 çok fazla istek gönderildiği anlamına gelir. İstemci hız sınırına uymalı ve aralıklarla denemelidir."}
+{"id":"tls","text":"TLS 1.3 el sıkışmayı tek gidiş dönüşe indirir ve eski şifre takımlarını kaldırır."}
+{"id":"parola","text":"Parolanızı unuttuysanız giriş ekranındaki bağlantıdan sıfırlama e-postası isteyin. Bağlantı otuz dakika geçerlidir."}
+{"id":"iki-adim","text":"İki adımlı doğrulama, parola çalınsa bile telefonunuza gelen kod olmadan oturum açılmasını engeller."}
+{"id":"yedekleme","text":"Veritabanı yedekleri her gece alınır, şifrelenir ve otuz gün saklanır. Geri yükleme ayda bir denenir."}
+{"id":"kuyruk","text":"Sınırlı bir istek kuyruğu, sunucu aşırı yüklendiğinde belleğin tükenmesini önler ve fazla istekleri erken reddeder."}
+{"id":"onbellek","text":"Önbellek, sık istenen yanıtları bellekte tutarak gecikmeyi düşürür; süresi dolan kayıtlar silinir."}
+{"id":"rust-sahiplik","text":"Rust dilinde sahiplik kuralları, çöp toplayıcı olmadan bellek güvenliği sağlar ve veri yarışlarını derleme anında engeller."}
+{"id":"python-gil","text":"Python yorumlayıcısındaki küresel kilit, iş parçacıklarının aynı anda bayt kodu çalıştırmasını engeller."}
+{"id":"git-dal","text":"Git ile yeni bir dal açıp değişikliklerinizi orada biriktirin, ardından birleştirme isteği gönderin."}
+{"id":"mercimek","text":"Mercimek çorbası için kırmızı mercimek, soğan, havuç ve patates haşlanır, blenderdan geçirilip tereyağlı sosla servis edilir."}
+{"id":"menemen","text":"Menemende domates ve biber zeytinyağında pişirilir, yumurta en son eklenir. Soğan konup konmayacağı tartışmalıdır."}
+{"id":"ekmek","text":"Ekşi mayalı ekmek hamuru bir gece dinlendirilir, sonra çok sıcak fırında buharla pişirilir."}
+{"id":"baklava","text":"Baklava yufkaları tek tek yağlanır, aralarına Antep fıstığı serpilir ve soğuk şerbet sıcak tatlının üzerine dökülür."}
+{"id":"kahve","text":"Türk kahvesi cezvede soğuk suyla kısık ateşte pişirilir, köpüğü fincanlara paylaştırılır."}
+{"id":"cay","text":"Çay demlenirken alt demlikteki su sürekli kaynar, üst demlik on beş dakika bekletilir."}
+{"id":"zeytinyagi","text":"Soğuk sıkım zeytinyağı koyu renkli şişede, ışıktan ve ısıdan uzakta saklanmalıdır."}
+{"id":"kalp","text":"Düzenli yürüyüş kalp ve damar sağlığını korur, tansiyonu düşürmeye yardım eder."}
+{"id":"uyku","text":"Yetişkinlerin gecede yedi ile dokuz saat uyuması önerilir; uykusuzluk dikkat ve belleği zayıflatır."}
+{"id":"grip","text":"Grip aşısı her sonbaharda yenilenir çünkü dolaşımdaki virüsler yıldan yıla değişir."}
+{"id":"ates","text":"Çocuklarda ateş 38,5 derecenin üzerine çıkarsa bol sıvı verilmeli ve hekime danışılmalıdır."}
+{"id":"dis","text":"Dişler günde iki kez florürlü macunla fırçalanmalı, yılda bir diş hekimine gidilmelidir."}
+{"id":"migren","text":"Migren ağrısı çoğunlukla başın tek tarafında zonklar; ışık ve ses rahatsızlığı artırır."}
+{"id":"pasaport","text":"Pasaport başvurusu nüfus müdürlüğünden randevuyla yapılır. Biyometrik fotoğraf ve harç dekontu gerekir."}
+{"id":"ehliyet","text":"Sürücü belgesi yenilemek için sağlık raporu ve biyometrik fotoğrafla nüfus müdürlüğüne gidilir."}
+{"id":"vergi","text":"Gelir vergisi beyannamesi mart ayı sonuna kadar verilir ve vergi iki taksitte ödenir."}
+{"id":"kira","text":"Kira sözleşmesinde yıllık artış oranı, tüketici fiyat endeksinin on iki aylık ortalamasını aşamaz."}
+{"id":"fatura","text":"Elektrik faturasını son ödeme tarihinden sonra yatıranlara gecikme zammı yansıtılır."}
+{"id":"emeklilik","text":"Emekli aylığı, prim gün sayısı ve sigortalılık süresi dolduğunda bağlanır."}
+{"id":"kargo-iade","text":"Satın alınan ürünü on dört gün içinde gerekçe göstermeden iade edebilirsiniz; kargo ücreti satıcıya aittir."}
+{"id":"garanti","text":"Garanti süresi içinde arızalanan cihaz ücretsiz onarılır, onarılamazsa yenisiyle değiştirilir."}
+{"id":"tren","text":"Yüksek hızlı tren Ankara ile İstanbul arasını yaklaşık dört buçuk saatte alır. Biletler on beş gün önce satışa çıkar."}
+{"id":"otobus","text":"Belediye otobüslerinde aktarma, ilk binişten sonraki yetmiş beş dakika içinde indirimlidir."}
+{"id":"bisiklet","text":"Sahil boyunca uzanan bisiklet yolu on iki kilometredir; kiralama istasyonları her iki uçta bulunur."}
+{"id":"ucak","text":"Uçuşa iki saat kala havalimanında olunmalı; kabin bagajı sekiz kiloyu geçmemelidir."}
+{"id":"kapadokya","text":"Kapadokya'da balonlar gün doğumunda havalanır, peribacalarının üzerinden süzülerek bir saat uçar."}
+{"id":"efes","text":"Efes antik kentindeki Celsus Kütüphanesi ikinci yüzyılda Romalı bir valinin anısına yapılmıştır."}
+{"id":"pamukkale","text":"Pamukkale travertenleri, kalsiyumlu termal suyun yamaçta bıraktığı beyaz basamaklardan oluşur."}
+{"id":"deprem","text":"Deprem sırasında sağlam bir masanın altına çökün, başınızı koruyun ve sarsıntı bitene kadar tutunun."}
+{"id":"deprem-canta","text":"Afet çantasında su, konserve, el feneri, düdük, ilk yardım malzemesi ve belgelerin kopyası bulunmalıdır."}
+{"id":"yangin","text":"Yangın çıkarsa asansörü kullanmayın, dumanın altında eğilerek merdivenden çıkın ve 112'yi arayın."}
+{"id":"hava","text":"Yarın Karadeniz kıyılarında kuvvetli yağmur, iç kesimlerde sis bekleniyor."}
+{"id":"kuraklik","text":"Barajlardaki doluluk oranı kuraklık nedeniyle son on yılın en düşük düzeyine indi."}
+{"id":"geri-donusum","text":"Cam, kâğıt, metal ve plastik atıklar ayrı kutulara atılırsa geri dönüştürülebilir."}
+{"id":"arı","text":"Arılar çiçekleri tozlaştırarak meyve ve sebze üretiminin sürmesini sağlar; kovan ölümleri çiftçileri kaygılandırıyor."}
+{"id":"kedi","text":"Kediler günün büyük bölümünü uyuyarak geçirir ve tırnaklarını bilemek için tahtaya ihtiyaç duyar."}
+{"id":"kopek","text":"Yavru köpeklerin karma aşısı altı haftalıkken başlar ve üç hafta arayla tekrarlanır."}
+{"id":"satranc","text":"Satrançta rok, şahı güvene alırken kaleyi oyuna sokan tek çift taş hamlesidir."}
+{"id":"futbol","text":"Ofsayt kuralına göre hücum oyuncusu, pas verildiği anda savunmanın sondan ikinci oyuncusundan ileride olamaz."}
+{"id":"saz","text":"Bağlama, halk müziğinde en yaygın telli çalgıdır; uzun saplı olanına divan sazı denir."}
+{"id":"film","text":"Yönetmenin son filmi festivalde en iyi senaryo ödülünü kazandı ve kasımda gösterime girecek."}
+{"id":"resim","text":"Yağlı boya tablolar doğrudan güneş almayan, nemi sabit bir odada sergilenmelidir."}

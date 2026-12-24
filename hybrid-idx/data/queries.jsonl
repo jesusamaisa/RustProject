@@ -1,0 +1,48 @@
+{"query":"E-404","relevant":["hata-e404"]}
+{"query":"E-503 hatası","relevant":["hata-e503"]}
+{"query":"TLS 1.3","relevant":["tls"]}
+{"query":"kütüphane kaçta kapanıyor","relevant":["kutuphane-saat"]}
+{"query":"ödünç kitabı geç iade edersem","relevant":["kutuphane-odunc"]}
+{"query":"kitapların iadesi","relevant":["kutuphane-odunc"]}
+{"query":"yurtlara nasıl başvurulur","relevant":["yurt-basvuru"]}
+{"query":"öğrencilere burs","relevant":["burs"]}
+{"query":"sınav sonucuna itirazlar","relevant":["sinav-itiraz"]}
+{"query":"stajlar kaç gün sürüyor","relevant":["staj"]}
+{"query":"parolamı sıfırlamak istiyorum","relevant":["parola"]}
+{"query":"doğrulama kodu telefon","relevant":["iki-adim"]}
+{"query":"yedeklerin saklanması","relevant":["yedekleme"]}
+{"query":"istekleri reddeden kuyruklar","relevant":["kuyruk","hata-e429"]}
+{"query":"önbelleğe alma","relevant":["onbellek"]}
+{"query":"bellek güvenliği","relevant":["rust-sahiplik"]}
+{"query":"dalları birleştirmek","relevant":["git-dal"]}
+{"query":"mercimekli çorba tarifi","relevant":["mercimek"]}
+{"query":"yumurtalı domatesli yemek","relevant":["menemen"]}
+{"query":"fıstıklı tatlı","relevant":["baklava"]}
+{"query":"kahvenin köpüğü","relevant":["kahve"]}
+{"query":"zeytinyağını nasıl saklamalıyım","relevant":["zeytinyagi"]}
+{"query":"uyumak kaç saat","relevant":["uyku"]}
+{"query":"aşılar","relevant":["grip","kopek"]}
+{"query":"çocuğun ateşi çıktı","relevant":["ates"]}
+{"query":"başım ağrıyor","relevant":["migren"]}
+{"query":"biyometrik fotoğraf","relevant":["pasaport","ehliyet"]}
+{"query":"vergiyi ne zaman ödeyeceğim","relevant":["vergi"]}
+{"query":"kiralar ne kadar artabilir","relevant":["kira"]}
+{"query":"faturayı geç ödemek","relevant":["fatura"]}
+{"query":"aldığım ürünü iade etmek","relevant":["kargo-iade"]}
+{"query":"bozulan cihazın garantisi","relevant":["garanti"]}
+{"query":"trenle Ankara'dan İstanbul'a","relevant":["tren"]}
+{"query":"bisikletler","relevant":["bisiklet"]}
+{"query":"uçakta bagaj sınırı","relevant":["ucak"]}
+{"query":"balona binmek","relevant":["kapadokya"]}
+{"query":"antik kentler","relevant":["efes"]}
+{"query":"depremde ne yapmalı","relevant":["deprem","deprem-canta"]}
+{"query":"yangında asansöre binilir mi","relevant":["yangin"]}
+{"query":"yağmurlu hava","relevant":["hava"]}
+{"query":"plastiklerin geri dönüşümü","relevant":["geri-donusum"]}
+{"query":"köpeğimi ne zaman aşılatmalıyım","relevant":["kopek"]}
+{"query":"ofsayt","relevant":["futbol"]}
+{"query":"ödüllü filmler","relevant":["film"]}
+{"query":"otomobil sürmek için belge","relevant":["ehliyet"]}
+{"query":"seyahat için gerekli evraklar","relevant":["pasaport"]}
+{"query":"müzik aletleri","relevant":["saz"]}
+{"query":"su kıtlığı","relevant":["kuraklik"]}
