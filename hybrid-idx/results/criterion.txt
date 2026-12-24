@@ -1,0 +1,4 @@
+hnsw/5k/ef64            time:   [32.090 µs 34.405 µs 37.151 µs]
+exact/5k                time:   [417.72 µs 449.39 µs 486.50 µs]
+dot/128                 time:   [22.389 ns 22.954 ns 23.552 ns]
+embed/7 sözcük        time:   [37.815 µs 39.704 µs 41.840 µs]
