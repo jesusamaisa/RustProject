@@ -1,0 +1,8 @@
+{"id":"tr-kisa","prompt":"Türkiye'nin başkenti"}
+{"id":"en-short","prompt":"The capital of France is"}
+{"id":"en-list","prompt":"Three reasons to use bounded queues in a server:\n1."}
+{"id":"tr-orta","prompt":"Bir HTTP sunucusunda istek kuyruğu dolduğunda yeni istekleri reddetmek, hepsini kabul edip yavaşlatmaktan daha iyidir, çünkü"}
+{"id":"en-code","prompt":"fn fibonacci(n: u64) -> u64 {\n"}
+{"id":"tr-utf8","prompt":"Yağmurlu bir günde şemsiyesini unutan çocuk 🌧"}
+{"id":"en-medium","prompt":"Reproducibility in machine learning means that another engineer can run the same code with the same inputs and obtain the same outputs. In practice this is hard because"}
+{"id":"tr-uzun","prompt":"Aşağıdaki metni özetle. Yerel çıkarım sunucuları, modeli kullanıcının kendi donanımında çalıştırır. Bu yaklaşım veriyi kurum dışına çıkarmaz ve ağ gecikmesini ortadan kaldırır. Buna karşılık bellek ve işlemci sınırlıdır; aynı anda gelen istekler sıraya alınmalı, sıra uzadığında yeni istekler açık bir hata koduyla geri çevrilmelidir. Özet:"}
