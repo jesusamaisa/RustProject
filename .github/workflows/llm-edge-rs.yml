@@ -1,0 +1,26 @@
+name: llm-edge-rs
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: llm-edge-rs
+jobs:
+  check:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.100.0
+        with: { components: "rustfmt, clippy" }
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: llm-edge-rs
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - run: cargo clippy -p llm-edge --no-default-features --all-targets --locked -- -D warnings
+      - run: cargo test --workspace --locked
