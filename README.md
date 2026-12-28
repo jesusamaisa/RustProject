@@ -9,6 +9,7 @@ Rust ile veri işleme ve yapay zekâ uygulamaları için geliştirdiğim araçla
 | 01 | 24.12.2026 | [drift-stream](drift-stream/) | CSV akışındaki dağılım değişimlerini kolon bazında saptar ve bozuk satırları ayırır. |
 | 02 | 24.12.2026 | [hybrid-idx](hybrid-idx/) | BM25 sözcük eşleşmelerini ve HNSW vektör aramasını RRF ile tek sonuç listesinde birleştirir. |
 | 03 | 25.12.2026 | [llm-edge-rs](llm-edge-rs/) | Tek makinede LLM yanıtlarını akış halinde sunar, istek kuyruğunu sınırlar ve Prometheus metrikleri yayınlar. |
+| 04 | 28.12.2026 | [mcp-guard-rs](mcp-guard-rs/) | Yapay zekâ ajanının araç çağrılarını izin, şema ve kota açısından denetler, her çağrıyı kaydeder. |
 
 ## Hızlı başlangıç
 
@@ -56,6 +57,19 @@ curl -N http://127.0.0.1:8080/v1/completions -H "Content-Type: application/json"
 ```
 
 [GGUF ile çalıştırma](llm-edge-rs/README.md) · [Sunucu tasarımı](llm-edge-rs/docs/BOLUM.md) · [Mistral 7B ölçümleri](llm-edge-rs/results/mistral-7b-q4.md)
+
+### 04 · mcp-guard-rs
+
+Depo kökünden etiketli 38 çağrıyı örnek politikaya karşı çalıştırın. API anahtarı gerekmez, sahte araç sunucusu projeyle gelir.
+
+```sh
+cd mcp-guard-rs
+cargo run --locked --release -- eval
+```
+
+[Örnek sonuçta](mcp-guard-rs/results/eval.txt) 30 ihlalin tamamı engellenmiş, 8 meşru çağrının tamamına izin verilmiştir. Vekili `serve` komutuyla başlatıp kendi isteklerinizi de gönderebilirsiniz.
+
+[Politika ve kullanım](mcp-guard-rs/README.md) · [Tasarım](mcp-guard-rs/docs/BOLUM.md) · [Gecikme ölçümleri](mcp-guard-rs/results/bench.md)
 
 ## Testler
 
