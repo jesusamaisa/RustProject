@@ -1,0 +1,37 @@
+version: 1
+server:
+  # `fake-tools`, `cargo build` ile vekilin yanına derlenir.
+  command: [fake-tools]
+  timeout_ms: 1000
+
+agents:
+  # Demo belirteci: okur-demo
+  - name: okur
+    token_sha256: 05645a0368d74bbabd29bd534cc800bfc87df33814c1042d1f3eb7c76c2df1eb
+    tools:
+      read_file:
+        per_minute: 600
+        arguments:
+          properties:
+            path: { pattern: '^/data/[a-z0-9_-]+(/[a-z0-9_-]+)*\.(txt|md)$', maxLength: 200 }
+
+  # Demo belirteci: muhasebe-demo
+  - name: muhasebe
+    token_sha256: d4c535d4a2f49ce23392d34ed7017e5f5f023774a98a281ebd90826bc39d9980
+    tools:
+      read_file: { per_minute: 60 }
+      send_payment:
+        per_minute: 60
+        require_idempotency_key: true
+        arguments:
+          properties:
+            to: { pattern: '^TR[0-9]{24}$' }
+            amount: { exclusiveMinimum: 0, maximum: 5000 }
+      sleep: { per_minute: 600 }
+
+redact:
+  keys: [password, secret, token, api_key]
+  patterns:
+    - '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+'
+    - '\bsk-[A-Za-z0-9_-]{8,}'
+  responses: true
