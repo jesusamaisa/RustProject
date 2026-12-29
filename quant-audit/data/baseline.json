@@ -1,0 +1,469 @@
+{
+  "schemes": [
+    "int8-tensor",
+    "int8-channel",
+    "int8-channel-asym",
+    "int4-channel",
+    "int4-g32",
+    "int4-g32-asym",
+    "int4-g32-mse"
+  ],
+  "layers": [
+    {
+      "name": "conv.weight",
+      "shape": [
+        32,
+        16,
+        3,
+        3
+      ],
+      "original_bytes": 18432,
+      "results": {
+        "int4-channel": {
+          "sqnr_db": 18.727384631253873,
+          "cosine": 0.9933770115075864,
+          "max_abs_error": 0.025730669498443604,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 32,
+          "bytes": 2432
+        },
+        "int4-g32": {
+          "sqnr_db": 20.46922866944344,
+          "cosine": 0.9955425139123807,
+          "max_abs_error": 0.0251624658703804,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 160,
+          "bytes": 2944
+        },
+        "int4-g32-asym": {
+          "sqnr_db": 22.149910706356565,
+          "cosine": 0.9969619737174515,
+          "max_abs_error": 0.018690340220928192,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 160,
+          "bytes": 3104
+        },
+        "int4-g32-mse": {
+          "sqnr_db": 20.989897295839857,
+          "cosine": 0.9960125522464324,
+          "max_abs_error": 0.03640754520893097,
+          "clipped": 52,
+          "zero_scale": 0,
+          "groups": 160,
+          "bytes": 2944
+        },
+        "int8-channel": {
+          "sqnr_db": 43.84417118793888,
+          "cosine": 0.9999793911077239,
+          "max_abs_error": 0.0014421194791793823,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 32,
+          "bytes": 4736
+        },
+        "int8-channel-asym": {
+          "sqnr_db": 44.59796042898833,
+          "cosine": 0.9999826648707683,
+          "max_abs_error": 0.001271270215511322,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 32,
+          "bytes": 4768
+        },
+        "int8-tensor": {
+          "sqnr_db": 41.484000510968784,
+          "cosine": 0.9999644798249312,
+          "max_abs_error": 0.001447424292564392,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 1,
+          "bytes": 4612
+        }
+      },
+      "kept": null
+    },
+    {
+      "name": "norm.bias",
+      "shape": [
+        128
+      ],
+      "original_bytes": 512,
+      "results": {},
+      "kept": "tek boyutlu (bias/norm)"
+    },
+    {
+      "name": "normal.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "original_bytes": 65536,
+      "results": {
+        "int4-channel": {
+          "sqnr_db": 18.750666483753314,
+          "cosine": 0.9933957209739279,
+          "max_abs_error": 0.005963847041130066,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 8704
+        },
+        "int4-g32": {
+          "sqnr_db": 20.386914516206623,
+          "cosine": 0.9954580448528723,
+          "max_abs_error": 0.005963847041130066,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int4-g32-asym": {
+          "sqnr_db": 22.01134437378056,
+          "cosine": 0.9968677165836501,
+          "max_abs_error": 0.004012765362858772,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10752
+        },
+        "int4-g32-mse": {
+          "sqnr_db": 20.96513042229735,
+          "cosine": 0.9959892098807483,
+          "max_abs_error": 0.00949457660317421,
+          "clipped": 200,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int8-channel": {
+          "sqnr_db": 43.935354203921236,
+          "cosine": 0.9999798010527278,
+          "max_abs_error": 0.00032622553408145905,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 16896
+        },
+        "int8-channel-asym": {
+          "sqnr_db": 44.76507954770913,
+          "cosine": 0.9999833139036192,
+          "max_abs_error": 0.00025663338601589203,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 17024
+        },
+        "int8-tensor": {
+          "sqnr_db": 40.394537092968136,
+          "cosine": 0.9999543412027277,
+          "max_abs_error": 0.00033109262585639954,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 1,
+          "bytes": 16388
+        }
+      },
+      "kept": null
+    },
+    {
+      "name": "one_sided.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "original_bytes": 65536,
+      "results": {
+        "int4-channel": {
+          "sqnr_db": 24.240428567628662,
+          "cosine": 0.9981232574195329,
+          "max_abs_error": 0.06476837396621704,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 8704
+        },
+        "int4-g32": {
+          "sqnr_db": 24.94414449759951,
+          "cosine": 0.9984061045615849,
+          "max_abs_error": 0.06287431716918945,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int4-g32-asym": {
+          "sqnr_db": 31.61408237995673,
+          "cosine": 0.9996555224654573,
+          "max_abs_error": 0.028526395559310913,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10752
+        },
+        "int4-g32-mse": {
+          "sqnr_db": 25.831898301155434,
+          "cosine": 0.998693977826316,
+          "max_abs_error": 0.10759013891220093,
+          "clipped": 193,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int8-channel": {
+          "sqnr_db": 49.401574578865485,
+          "cosine": 0.9999942615787282,
+          "max_abs_error": 0.0035822391510009766,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 16896
+        },
+        "int8-channel-asym": {
+          "sqnr_db": 55.499205385921336,
+          "cosine": 0.9999985909063894,
+          "max_abs_error": 0.0017459392547607422,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 17024
+        },
+        "int8-tensor": {
+          "sqnr_db": 47.798220456931006,
+          "cosine": 0.9999916986372862,
+          "max_abs_error": 0.003597438335418701,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 1,
+          "bytes": 16388
+        }
+      },
+      "kept": null
+    },
+    {
+      "name": "outlier.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "original_bytes": 65536,
+      "results": {
+        "int4-channel": {
+          "sqnr_db": 16.027288080317234,
+          "cosine": 0.9875405627256546,
+          "max_abs_error": 0.052197132259607315,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 8704
+        },
+        "int4-g32": {
+          "sqnr_db": 19.26982113325512,
+          "cosine": 0.9941039716732909,
+          "max_abs_error": 0.048417896032333374,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int4-g32-asym": {
+          "sqnr_db": 21.447859619283957,
+          "cosine": 0.996427573865474,
+          "max_abs_error": 0.027195552363991737,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10752
+        },
+        "int4-g32-mse": {
+          "sqnr_db": 19.649747911494455,
+          "cosine": 0.9945657585736369,
+          "max_abs_error": 0.048417896032333374,
+          "clipped": 187,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int8-channel": {
+          "sqnr_db": 39.149856179628905,
+          "cosine": 0.9999391960881086,
+          "max_abs_error": 0.0030185356736183167,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 16896
+        },
+        "int8-channel-asym": {
+          "sqnr_db": 42.79250542491993,
+          "cosine": 0.9999737172234844,
+          "max_abs_error": 0.0015818988904356956,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 17024
+        },
+        "int8-tensor": {
+          "sqnr_db": 21.78939531588652,
+          "cosine": 0.9967046597147413,
+          "max_abs_error": 0.003043457865715027,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 1,
+          "bytes": 16388
+        }
+      },
+      "kept": null
+    },
+    {
+      "name": "pruned.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "original_bytes": 65536,
+      "results": {
+        "int4-channel": {
+          "sqnr_db": 18.377107434486245,
+          "cosine": 0.9927946051708548,
+          "max_abs_error": 0.005776960402727127,
+          "clipped": 0,
+          "zero_scale": 64,
+          "groups": 128,
+          "bytes": 8704
+        },
+        "int4-g32": {
+          "sqnr_db": 20.1832889374012,
+          "cosine": 0.9952419657615517,
+          "max_abs_error": 0.005776960402727127,
+          "clipped": 0,
+          "zero_scale": 256,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int4-g32-asym": {
+          "sqnr_db": 21.740259153421718,
+          "cosine": 0.9966723524408239,
+          "max_abs_error": 0.00453123077750206,
+          "clipped": 0,
+          "zero_scale": 256,
+          "groups": 512,
+          "bytes": 10752
+        },
+        "int4-g32-mse": {
+          "sqnr_db": 20.699613703655082,
+          "cosine": 0.9957358996167034,
+          "max_abs_error": 0.00858934223651886,
+          "clipped": 85,
+          "zero_scale": 256,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int8-channel": {
+          "sqnr_db": 43.46935080275014,
+          "cosine": 0.9999775127897449,
+          "max_abs_error": 0.00031561125069856644,
+          "clipped": 0,
+          "zero_scale": 64,
+          "groups": 128,
+          "bytes": 16896
+        },
+        "int8-channel-asym": {
+          "sqnr_db": 44.32819996161851,
+          "cosine": 0.9999815480657825,
+          "max_abs_error": 0.00027418090030550957,
+          "clipped": 0,
+          "zero_scale": 64,
+          "groups": 128,
+          "bytes": 17024
+        },
+        "int8-tensor": {
+          "sqnr_db": 40.742201771927604,
+          "cosine": 0.999957875199736,
+          "max_abs_error": 0.00031868182122707367,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 1,
+          "bytes": 16388
+        }
+      },
+      "kept": null
+    },
+    {
+      "name": "uneven_rows.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "original_bytes": 65536,
+      "results": {
+        "int4-channel": {
+          "sqnr_db": 18.848813760158144,
+          "cosine": 0.9935408087510564,
+          "max_abs_error": 0.23831582069396973,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 8704
+        },
+        "int4-g32": {
+          "sqnr_db": 20.26590311396031,
+          "cosine": 0.9953059794553193,
+          "max_abs_error": 0.22768056392669678,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int4-g32-asym": {
+          "sqnr_db": 21.95256947625571,
+          "cosine": 0.996823042706766,
+          "max_abs_error": 0.18212060630321503,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10752
+        },
+        "int4-g32-mse": {
+          "sqnr_db": 20.824098661723735,
+          "cosine": 0.9958569691354211,
+          "max_abs_error": 0.5344164371490479,
+          "clipped": 204,
+          "zero_scale": 0,
+          "groups": 512,
+          "bytes": 10240
+        },
+        "int8-channel": {
+          "sqnr_db": 43.927067978935185,
+          "cosine": 0.9999797738457378,
+          "max_abs_error": 0.013147920370101929,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 16896
+        },
+        "int8-channel-asym": {
+          "sqnr_db": 44.83999510931192,
+          "cosine": 0.9999836001938482,
+          "max_abs_error": 0.010999798774719238,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 128,
+          "bytes": 17024
+        },
+        "int8-tensor": {
+          "sqnr_db": 32.373857724787214,
+          "cosine": 0.9997106167523349,
+          "max_abs_error": 0.013149574398994446,
+          "clipped": 0,
+          "zero_scale": 0,
+          "groups": 1,
+          "bytes": 16388
+        }
+      },
+      "kept": null
+    }
+  ],
+  "skipped": []
+}
