@@ -10,6 +10,7 @@ Rust ile veri işleme ve yapay zekâ uygulamaları için geliştirdiğim araçla
 | 02 | 24.12.2026 | [hybrid-idx](hybrid-idx/) | BM25 sözcük eşleşmelerini ve HNSW vektör aramasını RRF ile tek sonuç listesinde birleştirir. |
 | 03 | 25.12.2026 | [llm-edge-rs](llm-edge-rs/) | Tek makinede LLM yanıtlarını akış halinde sunar, istek kuyruğunu sınırlar ve Prometheus metrikleri yayınlar. |
 | 04 | 28.12.2026 | [mcp-guard-rs](mcp-guard-rs/) | Yapay zekâ ajanının araç çağrılarını izin, şema ve kota açısından denetler, her çağrıyı kaydeder. |
+| 05 | 29.12.2026 | [quant-audit](quant-audit/) | Model ağırlıklarını INT8 ve INT4'e nicemlemenin getireceği hatayı modeli çalıştırmadan katman katman ölçer. |
 
 ## Hızlı başlangıç
 
@@ -70,6 +71,19 @@ cargo run --locked --release -- eval
 [Örnek sonuçta](mcp-guard-rs/results/eval.txt) 30 ihlalin tamamı engellenmiş, 8 meşru çağrının tamamına izin verilmiştir. Vekili `serve` komutuyla başlatıp kendi isteklerinizi de gönderebilirsiniz.
 
 [Politika ve kullanım](mcp-guard-rs/README.md) · [Tasarım](mcp-guard-rs/docs/BOLUM.md) · [Gecikme ölçümleri](mcp-guard-rs/results/bench.md)
+
+### 05 · quant-audit
+
+Depo kökünden örnek modeli yedi nicemleme yöntemiyle denetleyin. Model dosyası projeyle gelir, ayrıca indirme gerekmez.
+
+```sh
+cd quant-audit
+cargo run --locked --release -- audit data/synthetic.safetensors --summary
+```
+
+[Örnek sonuçta](quant-audit/results/synthetic.md) birkaç aykırı değer, tek ölçekli INT8'in SQNR değerini 21,8 dB'ye düşürmüş, satır başına ölçek bunu 39,1 dB'ye çıkarmıştır. Kendi `safetensors` dosyanızı da aynı komutla denetleyebilirsiniz.
+
+[Kullanım](quant-audit/README.md) · [Tasarım](quant-audit/docs/BOLUM.md) · [YOLOv8 ölçümleri](quant-audit/results/yolov8.md) · [Hız ölçümleri](quant-audit/results/bench.md)
 
 ## Testler
 
