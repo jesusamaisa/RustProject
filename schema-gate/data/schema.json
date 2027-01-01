@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["kategori", "siparis_no", "tutar_tl", "iade_istiyor", "ozet"],
+  "properties": {
+    "kategori": {"enum": ["kargo", "iade", "fatura", "teknik", "diger"]},
+    "siparis_no": {"type": ["string", "null"], "pattern": "^TR-[0-9]{6}$"},
+    "tutar_tl": {"type": ["number", "null"], "minimum": 0},
+    "iade_istiyor": {"type": "boolean"},
+    "ozet": {"type": "string", "minLength": 5, "maxLength": 120}
+  }
+}

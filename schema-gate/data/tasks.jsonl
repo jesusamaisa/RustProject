@@ -1,0 +1,20 @@
+{"text":"TR-204518 numaralı siparişim on gündür gelmedi, kargo nerede?","expect":{"kategori":"kargo","siparis_no":"TR-204518","tutar_tl":null,"iade_istiyor":false}}
+{"text":"Aldığım ayakkabı küçük geldi, iade edip 1250 liramı geri almak istiyorum. Sipariş TR-118203.","expect":{"kategori":"iade","siparis_no":"TR-118203","tutar_tl":1250,"iade_istiyor":true}}
+{"text":"Faturamda 89,90 TL fazladan ücret görünüyor, düzeltir misiniz?","expect":{"kategori":"fatura","siparis_no":null,"tutar_tl":89.9,"iade_istiyor":false}}
+{"text":"Uygulama ödeme ekranında donuyor, telefonu yeniden başlattım ama düzelmedi.","expect":{"kategori":"teknik","siparis_no":null,"tutar_tl":null,"iade_istiyor":false}}
+{"text":"Mağazanız pazar günü açık mı?","expect":{"kategori":"diger","siparis_no":null,"tutar_tl":null,"iade_istiyor":false}}
+{"text":"TR-330912 için kargo takip numarası çalışmıyor.","expect":{"kategori":"kargo","siparis_no":"TR-330912","tutar_tl":null,"iade_istiyor":false}}
+{"text":"Kulaklık bozuk çıktı. 799 TL ödedim, paramı geri istiyorum. Sipariş numaram TR-450021.","expect":{"kategori":"iade","siparis_no":"TR-450021","tutar_tl":799,"iade_istiyor":true}}
+{"text":"TR-781200 siparişimin faturasını şirket adına düzenleyebilir misiniz?","expect":{"kategori":"fatura","siparis_no":"TR-781200","tutar_tl":null,"iade_istiyor":false}}
+{"text":"Şifremi sıfırlamaya çalışıyorum ama e-posta gelmiyor.","expect":{"kategori":"teknik","siparis_no":null,"tutar_tl":null,"iade_istiyor":false}}
+{"text":"Kurumsal hediye seti yapıyor musunuz?","expect":{"kategori":"diger","siparis_no":null,"tutar_tl":null,"iade_istiyor":false}}
+{"text":"Kargocu paketi komşuya bırakmış, komşumda da yok. TR-609114.","expect":{"kategori":"kargo","siparis_no":"TR-609114","tutar_tl":null,"iade_istiyor":false}}
+{"text":"İade ettiğim ürünün 340 lirası hâlâ hesabıma yatmadı, sipariş TR-227761.","expect":{"kategori":"iade","siparis_no":"TR-227761","tutar_tl":340,"iade_istiyor":true}}
+{"text":"E-faturam mailime düşmedi, TR-512345 numaralı sipariş.","expect":{"kategori":"fatura","siparis_no":"TR-512345","tutar_tl":null,"iade_istiyor":false}}
+{"text":"Siteye girince 500 hatası alıyorum.","expect":{"kategori":"teknik","siparis_no":null,"tutar_tl":null,"iade_istiyor":false}}
+{"text":"Teslimat adresimi değiştirmem gerekiyor, TR-900417 henüz yola çıkmadı.","expect":{"kategori":"kargo","siparis_no":"TR-900417","tutar_tl":null,"iade_istiyor":false}}
+{"text":"Yanlış renk gönderilmiş. Geri gönderip 2.499 TL'mi almak istiyorum. TR-140088","expect":{"kategori":"iade","siparis_no":"TR-140088","tutar_tl":2499,"iade_istiyor":true}}
+{"text":"İki kez fatura kesilmiş, toplam 1.180 TL çekilmiş. TR-665502","expect":{"kategori":"fatura","siparis_no":"TR-665502","tutar_tl":1180,"iade_istiyor":false}}
+{"text":"Mobil uygulamada sepetim sürekli boşalıyor.","expect":{"kategori":"teknik","siparis_no":null,"tutar_tl":null,"iade_istiyor":false}}
+{"text":"İş başvurusu için kime yazabilirim?","expect":{"kategori":"diger","siparis_no":null,"tutar_tl":null,"iade_istiyor":false}}
+{"text":"Paket ezilmiş geldi ama ürün sağlam, bilginiz olsun. TR-371940","expect":{"kategori":"kargo","siparis_no":"TR-371940","tutar_tl":null,"iade_istiyor":false}}
