@@ -11,6 +11,7 @@ Rust ile veri işleme ve yapay zekâ uygulamaları için geliştirdiğim araçla
 | 03 | 25.12.2026 | [llm-edge-rs](llm-edge-rs/) | Tek makinede LLM yanıtlarını akış halinde sunar, istek kuyruğunu sınırlar ve Prometheus metrikleri yayınlar. |
 | 04 | 28.12.2026 | [mcp-guard-rs](mcp-guard-rs/) | Yapay zekâ ajanının araç çağrılarını izin, şema ve kota açısından denetler, her çağrıyı kaydeder. |
 | 05 | 29.12.2026 | [quant-audit](quant-audit/) | Model ağırlıklarını INT8 ve INT4'e nicemlemenin getireceği hatayı modeli çalıştırmadan katman katman ölçer. |
+| 06 | 02.01.2027 | [schema-gate](schema-gate/) | Dil modelinin yanıtından JSON'u ayıklar, şemaya göre denetler, uymuyorsa hataları söyleyip sınırlı sayıda yeniden sorar. |
 
 ## Hızlı başlangıç
 
@@ -84,6 +85,19 @@ cargo run --locked --release -- audit data/synthetic.safetensors --summary
 [Örnek sonuçta](quant-audit/results/synthetic.md) birkaç aykırı değer, tek ölçekli INT8'in SQNR değerini 21,8 dB'ye düşürmüş, satır başına ölçek bunu 39,1 dB'ye çıkarmıştır. Kendi `safetensors` dosyanızı da aynı komutla denetleyebilirsiniz.
 
 [Kullanım](quant-audit/README.md) · [Tasarım](quant-audit/docs/BOLUM.md) · [YOLOv8 ölçümleri](quant-audit/results/yolov8.md) · [Hız ölçümleri](quant-audit/results/bench.md)
+
+### 06 · schema-gate
+
+Depo kökünden kapının aşamalarını sahte modelle deneyin. Model kurulumu veya API anahtarı gerekmez, tablo her çalıştırmada aynı çıkar.
+
+```sh
+cd schema-gate
+cargo run --locked --release -- bench
+```
+
+Yerel `phi3.5` modeliyle yapılan [gerçek ölçümde](schema-gate/results/phi35-ornek.md) 20 yanıtın 11'i ilk seferde, 15'i en çok iki onarımdan sonra şemaya uymuştur. Bu 15 yanıtın yalnızca 5'inde dört alanın tümü doğrudur, yani şemaya uymak doğru olmak demek değildir.
+
+[Kitaplık ve komutlar](schema-gate/README.md) · [Tasarım](schema-gate/docs/BOLUM.md) · [Sahte model ölçümleri](schema-gate/results/bench.md)
 
 ## Testler
 
